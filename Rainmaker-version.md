@@ -41,7 +41,9 @@ After adding all this submodules and required files I still got this error when 
 undefined reference to `esp_ble_gap_start_advertising'
 
 This klinged a bell in my old brain. And it's that it seems this functions are only available in BLE 4.2 so if that happens please do a menuconfig:
+
 → Component config → Bluetooth → Bluedroid Options
+
 **And enable the BLE 4.2 features**
 
 We will be implementing Rainmaker examples in the next days and weeks, which will feature much more than an OFF / ON switch.
