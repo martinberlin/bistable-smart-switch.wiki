@@ -18,6 +18,13 @@ Components currently needed for Rainmaker are this ones (Extracted from .gitmodu
 	url = https://github.com/espressif/json_generator.git
 ```
 
+QUICK NOTE about this: **json_parser** is a light weight JSON parser built on top of [jsmn](https://github.com/zserge/jsmn). When I included this components initially got this error:
+
+components/json_parser/upstream/src/json_parser.c:23:10: fatal error: jsmn/jsmn.h: No such file or directory
+
+I had to go to the directory and make a: git submodule update --init --recursive
+But I guess this is not needed if you do that recursive fetching of the components at the very beginning. Just add this note so you are aware that some of the components might have their own dependencies.
+
 But that there are only the components that ESP Rainmaker examples use as submodules. Then there are another ones that are required but are not linked in this dynamic way using git repositories:
 
 * app_wifi
