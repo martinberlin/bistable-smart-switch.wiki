@@ -1,4 +1,4 @@
-[ESP Rainmaker](https://rainmaker.espressif.com/) is an IOT cloud software, firmware component and App (Android, I-Phone) that you can use to control Espressif devices for anything but in our case specially to make smart-home switches.
+[ESP Rainmaker](https://rainmaker.espressif.com/) is an IOT cloud software, firmware component and App (Android & iPhone) that you can use to control Espressif devices for anything but in our case specially to make smart-home switches.
 
 At the moment we will leave the implementation in a branch of this repository: [rainmaker](https://github.com/martinberlin/bistable-smart-switch/tree/rainmaker)
 
