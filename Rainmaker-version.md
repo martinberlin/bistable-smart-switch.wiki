@@ -18,6 +18,15 @@ Components currently needed for Rainmaker are this ones (Extracted from .gitmodu
 	url = https://github.com/espressif/json_generator.git
 ```
 
+But that there are only the components that ESP Rainmaker examples use as submodules. Then there are another ones that are required but are not linked in this dynamic way using git repositories:
+
+* app_wifi
+* esp_rainmaker
+* esp_schedule
+* qrcode
+
+This ones will be added making copies of them which is quite bad, since if they are updated, we have no way to resync it with mother repository. There will be a day where this will be easier to achieve but we still didn't arrived to that distant future.
+
 We will be implementing Rainmaker examples in the next days and weeks, which will feature much more than an OFF / ON switch.
 
 Stay tuned.
