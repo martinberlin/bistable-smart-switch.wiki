@@ -26,6 +26,6 @@ That's also a good one, because there are a lot of smart switches and devices, j
 But where you will find one device that exposes all Schematics, PCB designs, Firmware and all the rest of ideas and examples, in an open source way so you can make your own version?
 Well basically nowhere.
 
-That's why we created this repository. Because we want to push ideas further and also innovate in a market, doing designs that are challenging and smart.
+That's why we created this repository. Because we want to push ideas further and also innovate in the DIY market, doing designs that are challenging and smart.
 
 Because we can, we have the knowledge and the resources to do it. That's the "why" reason to answer that question
