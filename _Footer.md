@@ -1,0 +1,1 @@
+Bistable smart switch is an idea of [FASANI CORPORATION](https://fasani.de) with the collaboration of @goran-mahovlic and @gooddisplayepaper
