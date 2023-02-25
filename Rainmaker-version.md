@@ -34,6 +34,16 @@ But that there are only the components that ESP Rainmaker examples use as submod
 
 This ones will be added making copies of them which is quite bad, since if they are updated, we have no way to resync it with mother repository. There will be a day where this will be easier to achieve but we still didn't arrived to that distant future.
 
+### Additional Technotes
+
+After adding all this submodules and required files I still got this error when building:
+
+undefined reference to `esp_ble_gap_start_advertising'
+
+This klinged a bell in my old brain. And it's that it seems this functions are only available in BLE 4.2 so if that happens please do a menuconfig:
+→ Component config → Bluetooth → Bluedroid Options
+**And enable the BLE 4.2 features**
+
 We will be implementing Rainmaker examples in the next days and weeks, which will feature much more than an OFF / ON switch.
 
 Stay tuned.
