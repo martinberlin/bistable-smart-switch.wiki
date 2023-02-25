@@ -46,6 +46,13 @@ This klinged a bell in my old brain. And it's that it seems this functions are o
 
 **And enable the BLE 4.2 features**
 
+After that error come the last one of the day:
+Error: app partition is too small for binary bistable-smart-switch.bin size 0x18df50:
+  - Part 'factory' 0/0 @ 0x10000 size 0x100000 (overflow 0x8df50)
+
+Remember that adding Rainmaker to your Firmware will take a big piece of Flash resources and RAM since as you've seen before a lot of components including BLE, WiFi, Json parsing, generating and others. 
+Make sure to increase flash size to the maximum allowed by your MCU and also to add a proper custom partitions.csv to suit the program size.
+
 We will be implementing Rainmaker examples in the next days and weeks, which will feature much more than an OFF / ON switch.
 
 Stay tuned.
