@@ -13,6 +13,12 @@ Avg: 50mA at 3.3V peaks of 80mA when SPI data transmission takes place
 ![Consumption-S3-basic](https://user-images.githubusercontent.com/2692928/221404853-736a5733-7ebc-4f79-822d-cd51fecee1a6.jpeg) more details and [short video here](https://twitter.com/martinfasani/status/1628729010875166721)
 
 
+Different program test now using the branch: rainmaker
+The test was done after getting the pairing process done and checking how much it consumes to send a ON signal. As a difference with the other the first thing to see is WiFi activity that is represented by this 110 mA spikes about 10 times per second.
+
+**Program built:** main/switch/rainmaker/[cloud-switch.cpp](https://github.com/martinberlin/bistable-smart-switch/blob/rainmaker/main/switch/rainmaker/cloud-switch.cpp)
+
+![PKK-S3-Rainmaker-1000-samples-per-sec](https://user-images.githubusercontent.com/2692928/221407994-01114de6-1792-474f-8548-a929d3fe7ce3.png)
 
 
 
@@ -22,6 +28,3 @@ Avg: 50mA at 3.3V peaks of 80mA when SPI data transmission takes place
 
 
 
-
-
-https://twitter.com/martinfasani/status/1628729010875166721
