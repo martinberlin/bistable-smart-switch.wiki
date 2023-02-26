@@ -55,4 +55,6 @@ Make sure to increase flash size to the maximum allowed by your MCU and also to 
 
 We will be implementing Rainmaker examples in the next days and weeks, which will feature much more than an OFF / ON switch.
 
-Stay tuned.
+### Research links
+
+[ESP Rainmaker claim process](https://rainmaker.espressif.com/docs/claiming.html)
