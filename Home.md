@@ -6,6 +6,7 @@ There will be two hardware PCB's to support this goal:
 ![3D-mains-power](https://user-images.githubusercontent.com/2692928/221372751-562f9575-4f89-46e7-bdba-bc4e5990be3c.png)
 
 [Schematics PDF for mains power adapter](https://github.com/martinberlin/bistable-smart-switch/blob/master/Hardware/220AC-mini-C3-board/schematics/schematics.pdf)
+
     Update: The latest version moved the high voltage area to the right (Left only low voltage and signals)
 
 2. The **epaper controller with touch** receives 3.3V from the Mains power PCB and doesn't need an addition LDO regulator. The e-paper power circuit and MCU will all run from this 3.3V source.
