@@ -25,7 +25,7 @@ The ESP32-S3 version uses the DS3231 RTC; it uses the ambient temperature to adj
 
 There are a lot of smart switches and devices in the market, just check JUNG.de or ZAMEL.com; there are many others. 
 Where you will find one device that shares the full schematics, PCB design, firmware and plenty of ideas and examples as open source?
-Well basically nowhere.
+Well basically nowhere except some examples from **esphome.io** and other independent makers.
 
 That's why we created this repository. We want to push ideas further and also innovate in the DIY market by doing designs that are both challenging and smart.
 
