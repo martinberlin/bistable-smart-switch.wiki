@@ -2,7 +2,7 @@
 
 At the moment we will leave the implementation in a branch of this repository: [rainmaker](https://github.com/martinberlin/bistable-smart-switch/tree/rainmaker)
 
-**IMPORTANT: ** For iPhone users the latest [version 2.10.0](https://twitter.com/martinfasani/status/1629585213163552770) has an outdated Certificate and it won't work correctly (Pairing or even listing your current devices. Please use an Android device with version >= 2.10.1 where this is already fixed until they update the App Store version with a fixed release.
+**IMPORTANT: For iPhone users** the latest [version 2.10.0](https://twitter.com/martinfasani/status/1629585213163552770) has an outdated Certificate and it won't work correctly (Pairing or even listing your current devices. Please use an Android device with version >= 2.10.1 where this is already fixed until they update the App Store version with a fixed release.
 
 Since it will add some submodules and components which at least in the C3 version will leave a very small room for your own program.
 
