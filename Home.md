@@ -4,19 +4,19 @@ There will be two hardware PCB's to support this goal:
 1. **Mains power PCB** 220 AC to 3.3 DC converter with a Latch relay. This will provide as output, a stable 3.3 V for our second PCB, but also receive 2 signals to switch the relay ON and OFF. This could also be a solid state relay or any other thing, but we chose a latch because we like the sound and it also combines perfectly with our concept of "bistable". It just needs a 50 milliseconds pulse and consumes about 150 mA only in that moment to move the switch. 
 
 ![3D-mains-power](https://user-images.githubusercontent.com/2692928/221372751-562f9575-4f89-46e7-bdba-bc4e5990be3c.png)
-update: The new updated version moved the high voltage area to the right (Left only low voltage and signals)
+update: The latest version moved the high voltage area to the right (Left only low voltage and signals)
 
 2. The **epaper controller with touch** receives 3.3V from the Mains power PCB and doesn't need an addition LDO regulator. The e-paper power circuit and MCU will all run from this 3.3V source.
 
 ![3D-EPD-controller](https://user-images.githubusercontent.com/2692928/221372819-b073c4ca-4db9-41e4-89af-b4db8c9da878.png)
 
-This second PCB comes in two flavours: **ESP32-C3** that is the basic switch, which will be cheaper to produce, and the S3 PRO version. From the C3 model we have already created 3 working PCBs and 2 were sold of release 1.0. The first release didn't have an RTC on board.
+This second PCB comes in two flavors: **ESP32-C3** that is the basic switch, which will be cheaper to produce, and the S3 PRO version. From the C3 model we have already created 3 working PCBs and 2 were sold of release 1.0. The first release didn't have an RTC on board.
 
 ### Why you need an RTC into an ON / OFF switch ?
 
 Users had requested a way to measure power consumption, not house overall measurements, but just for the device that the switch controls. For that, we needed a real (accurate) clock that's independent of the MCU. We want to store precisely how long the lamp or device will be on and be aware of the date and hour. 
 The idea is to send this information to a mobile App and also to reset the counter at the first day day of each month.
-It will save each month's data and start the counter from 0 again. All of this information will be stored in the ESP32's Non Volatile Storage (NVS), so even if there is a power failure, it will retain the old information.
+It will save each month's data and start the counter from 0 again. All of this information will be stored in the ESP32's Non Volatile Storage (NVS), so even if there is a power failure, it will retain the saved information.
 
 The new release of the C3 version uses a PCF8563 RTC (Not as precise as the DS3231 and without an internal temperature sensor).
 The ESP32-S3 version uses the DS3231 RTC; it uses the ambient temperature to adjust the crystal distortion and the temperature can be read by the ESP32. The temperature is not as accurate compared to a dedicated temperature sensor (it can have a difference of 2 or 3 ° Celsius), it's a nice to have feature. The DS3231 also has a 1-second tick output pin which can be used by the micro-controller, or specific alarms can be set for a precise time/date.
