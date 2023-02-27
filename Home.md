@@ -4,7 +4,9 @@ There will be two hardware PCB's to support this goal:
 1. **Mains power PCB** 220 AC to 3.3 DC converter with a Latch relay. This will provide as output, a stable 3.3 V for our second PCB, but also receive 2 signals to switch the relay ON and OFF. This could also be a solid state relay or any other thing, but we chose a latch because we like the sound and it also combines perfectly with our concept of "bistable". It just needs a 50 milliseconds pulse and consumes about 150 mA only in that moment to move the switch. 
 
 ![3D-mains-power](https://user-images.githubusercontent.com/2692928/221372751-562f9575-4f89-46e7-bdba-bc4e5990be3c.png)
-update: The latest version moved the high voltage area to the right (Left only low voltage and signals)
+
+    [Schematics PDF for mains power adapter](https://github.com/martinberlin/bistable-smart-switch/blob/master/Hardware/220AC-mini-C3-board/schematics/schematics.pdf)
+    Update: The latest version moved the high voltage area to the right (Left only low voltage and signals)
 
 2. The **epaper controller with touch** receives 3.3V from the Mains power PCB and doesn't need an addition LDO regulator. The e-paper power circuit and MCU will all run from this 3.3V source.
 
