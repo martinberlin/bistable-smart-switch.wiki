@@ -10,21 +10,21 @@ update: The latest version moved the high voltage area to the right (Left only l
 
 ![3D-EPD-controller](https://user-images.githubusercontent.com/2692928/221372819-b073c4ca-4db9-41e4-89af-b4db8c9da878.png)
 
-This second PCB comes in two flavors: **ESP32-C3** that is the basic switch, which will be cheaper to produce, and the S3 PRO version. From the C3 model we have already created 3 working PCBs and 2 were sold of release 1.0. The first release didn't have an RTC on board.
+This second PCB comes in two flavors: **ESP32-C3** that is the basic switch, which will be cheaper to produce, and the S3 PRO version. From the C3 model we have already created 3 working PCBs and 2 were sold in release 1.0. The first release didn't have an RTC on board.
 
-### Why you need an RTC into an ON / OFF switch ?
+### Why do you need an RTC in an ON / OFF switch ?
 
-Users had requested a way to measure power consumption, not house overall measurements, but just for the device that the switch controls. For that, we needed a real (accurate) clock that's independent of the MCU. We want to store precisely how long the lamp or device will be on and be aware of the date and hour. 
+Users had requested a way to measure power consumption, not for the entire house, but just for the device that the switch controls. For that, we needed a real (accurate) clock that's independent of the MCU. We want to store precisely how long the lamp or device will be on and be aware of the date and hour. 
 The idea is to send this information to a mobile App and also to reset the counter at the first day day of each month.
 It will save each month's data and start the counter from 0 again. All of this information will be stored in the ESP32's Non Volatile Storage (NVS), so even if there is a power failure, it will retain the saved information.
 
 The new release of the C3 version uses a PCF8563 RTC (Not as precise as the DS3231 and without an internal temperature sensor).
-The ESP32-S3 version uses the DS3231 RTC; it uses the ambient temperature to adjust the crystal distortion and the temperature can be read by the ESP32. The temperature is not as accurate compared to a dedicated temperature sensor (it can have a difference of 2 or 3 ° Celsius), it's a nice to have feature. The DS3231 also has a 1-second tick output pin which can be used by the micro-controller, or specific alarms can be set for a precise time/date.
+The ESP32-S3 version uses the DS3231 RTC. It has an ambient temperature to adjust the crystal drift and the temperature value can also be read by the ESP32. The temperature is not as accurate as a dedicated temperature sensor (it can be off by 2 or 3 ° Celsius), but it's a nice to have feature. The DS3231 also has a 1-second tick output pin which can be used by the micro-controller, or specific alarms can be set for a precise time/date.
 
-### Why design just another smart home device?
+### Why design another smart home device?
 
 There are a lot of smart switches and devices in the market, just check JUNG.de or ZAMEL.com; there are many others. 
-Where you will find one device that shares the full schematics, PCB design, firmware and plenty of ideas and examples as open source?
+Where can you find one device that shares its full schematics, PCB design, firmware and plenty of ideas and examples as open source?
 Well basically nowhere except some examples from **esphome.io** and other independent makers.
 
 That's why we created this repository. We want to push ideas further and also innovate in the DIY market by doing designs that are both challenging and smart.
