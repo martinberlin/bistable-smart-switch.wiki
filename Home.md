@@ -15,6 +15,17 @@ There will be two hardware PCB's to support this goal:
 
 This second PCB comes in two flavors: **ESP32-C3** that is the basic switch, which will be cheaper to produce, and the S3 PRO version. From the C3 model we have already created 3 working PCBs and 2 were sold in release 1.0. The first release didn't have an RTC on board.
 
+### Current epaper UX
+
+1.0 version
+![UX_1 0](https://user-images.githubusercontent.com/2692928/221985997-8ff6bd2f-2048-4eba-b413-f7fc10f1af3f.jpg)
+
+Please note that the mission of this repository is to lay the most basic product UX but we are not going to work in doing a super fancy UX with different buttons and Tabs. That is your task, you can personalize this switch and make it yours, adding any background image or drawing you desire. This epaper has also a 4 gray mode but note that it leaves always an external black border black and it's also much slower than only monochrome.
+This current design you can find in the branch **rainmaker**. Set your mian/CMakeFiles to use the app source: 
+
+      set(app_sources "switch/rainmaker/cloud-switch.cpp")
+
+
 ### Why do you need an RTC in an ON / OFF switch ?
 
 Users had requested a way to measure power consumption, not for the entire house, but just for the device that the switch controls. For that, we needed a real (accurate) clock that's independent of the MCU. We want to store precisely how long the lamp or device will be on and be aware of the date and hour. 
