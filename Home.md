@@ -9,7 +9,7 @@ There will be two hardware PCB's to support this goal:
 
     Update: The latest version moved the high voltage area to the right (Left only low voltage and signals)
 
-2. The **epaper controller with touch** receives 3.3V from the Mains power PCB and doesn't need an addition LDO regulator. The e-paper power circuit and MCU will all run from this 3.3V source.
+2. The **epaper controller with touch** receives 3.3V from the mains power PCB and sends two output signals to move the latch relay. The e-paper power circuit and MCU will all run from this 3.3V source.
 
 ![3D-EPD-controller](https://user-images.githubusercontent.com/2692928/221372819-b073c4ca-4db9-41e4-89af-b4db8c9da878.png)
 
