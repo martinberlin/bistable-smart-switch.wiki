@@ -3,12 +3,9 @@ There will be two hardware PCB's to support this goal:
 
 1. **Mains power PCB** 220 AC to 3.3 DC converter with a Latch relay. This will provide as output, a stable 3.3 V for our second PCB, but also receive 2 signals to switch the relay ON and OFF. This could also be a solid state relay or any other thing, but we chose a latch because we like the sound and it also combines perfectly with our concept of "bistable". It just needs a 50 milliseconds pulse and consumes about 150 mA only in that moment to move the switch. 
 
-![3D-mains-power](https://user-images.githubusercontent.com/2692928/221372751-562f9575-4f89-46e7-bdba-bc4e5990be3c.png)
+![3D top-mains PCB](https://user-images.githubusercontent.com/2692928/222071579-93af7f46-0142-463e-ae38-8929769af300.png)
 
 [Schematics PDF for mains power adapter](https://github.com/martinberlin/bistable-smart-switch/blob/master/Hardware/220AC-mini-C3-board/schematics/schematics.pdf)
-
-![top-mains PCB](https://user-images.githubusercontent.com/2692928/222071579-93af7f46-0142-463e-ae38-8929769af300.png)
-
 
 2. The **epaper controller with touch** receives 3.3V from the mains power PCB and sends two output signals to move the latch relay. The e-paper power circuit and MCU will all run from this 3.3V source.
 
@@ -26,6 +23,9 @@ This current design you can find in the branch **rainmaker**. Set your mian/CMak
 
       set(app_sources "switch/rainmaker/cloud-switch.cpp")
 
+Preview of Rainmaker UX
+
+![Rainmaker-UX](https://user-images.githubusercontent.com/2692928/222072211-a73a70e4-88f2-4c63-86d0-96602d880c4d.jpeg)
 
 ### Why do you need an RTC in an ON / OFF switch ?
 
