@@ -7,7 +7,8 @@ There will be two hardware PCB's to support this goal:
 
 [Schematics PDF for mains power adapter](https://github.com/martinberlin/bistable-smart-switch/blob/master/Hardware/220AC-mini-C3-board/schematics/schematics.pdf)
 
-    Update: The latest version moved the high voltage area to the right (Left only low voltage and signals)
+![top-mains PCB](https://user-images.githubusercontent.com/2692928/222071579-93af7f46-0142-463e-ae38-8929769af300.png)
+
 
 2. The **epaper controller with touch** receives 3.3V from the mains power PCB and sends two output signals to move the latch relay. The e-paper power circuit and MCU will all run from this 3.3V source.
 
